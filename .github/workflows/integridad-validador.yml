@@ -18,7 +18,7 @@ jobs:
         shell: bash
         run: |
           set -euo pipefail
-          test "$(git rev-parse HEAD:.github/workflows/proteccion-diseno.yml)" = "c7ce9711f7760da16841ba74ddc8c26f335f08ca"
+          test "$(git rev-parse HEAD:.github/workflows/proteccion-diseno.yml)" = "29784ef2666871560df15bd62243b600e1c2dfe7"
           if git cat-file -e "$BASE_SHA:.github/workflows/integridad-validador.yml" 2>/dev/null; then
             git diff --exit-code "$BASE_SHA" HEAD -- .github/workflows
           else
