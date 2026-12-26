@@ -1,0 +1,26 @@
+name: Integridad del validador TODACHIC
+on:
+  pull_request:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  validator-integrity:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Verificar integridad de los flujos
+        env:
+          BASE_SHA: ${{ github.event.pull_request.base.sha }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          test "$(git rev-parse HEAD:.github/workflows/proteccion-diseno.yml)" = "2c0df2dfe4ad3225415e9d7a1ee2283f6956f3a7"
+          if git cat-file -e "$BASE_SHA:.github/workflows/integridad-validador.yml" 2>/dev/null; then
+            git diff --exit-code "$BASE_SHA" HEAD -- .github/workflows
+          else
+            git diff --exit-code "$BASE_SHA" HEAD -- .github/workflows/proteccion-diseno.yml
+          fi
