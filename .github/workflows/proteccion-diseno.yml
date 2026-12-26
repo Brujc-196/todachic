@@ -22,7 +22,7 @@ jobs:
               exit 1
             fi
           }
-          check prueba-catalogo.html 46ae115299d61dd9c18d361dd8ef21dfe89f4d5d
+          check prueba-catalogo.html 3a2de471766d42300f791bb3282a27ccf7890522
           check index.html a3c470d0eb79b2734bf14a188537dba65c600fed
           check logo-limpio.svg e9108b33ed5b9ed677011f7df25eedde0d544925
           check marca-todachic.svg 78283e8f5ecdaa6410aa1547f5000b95584a0fe2
