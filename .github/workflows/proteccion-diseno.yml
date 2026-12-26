@@ -1,0 +1,29 @@
+name: Proteccion diseno TODACHIC
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  design-v103:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Verificar archivos protegidos
+        shell: bash
+        run: |
+          set -euo pipefail
+          check() {
+            actual=$(git hash-object "$1")
+            if [[ "$actual" != "$2" ]]; then
+              echo "::error file=$1::Archivo protegido modificado"
+              exit 1
+            fi
+          }
+          check prueba-catalogo.html 52574850ad74d2397d743234eb7ff3106aa4e9fd
+          check index.html a3c470d0eb79b2734bf14a188537dba65c600fed
+          check logo-limpio.svg e9108b33ed5b9ed677011f7df25eedde0d544925
+          check marca-todachic.svg 78283e8f5ecdaa6410aa1547f5000b95584a0fe2
+          check wrangler.jsonc 3bc05a20dbbbdece7c92d2ca05a0531bdb980ad9
