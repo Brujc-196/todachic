@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T19:35:39.573Z",
+  "updated": "2026-12-31T18:40:08.016Z",
   "products": [
     {
       "name": "Top Strapless - Talle Único- Negro",
@@ -8,7 +8,16 @@
       "price": 12000,
       "size": null,
       "photo": "images/import-b184bd233057a5db9c801b201c36552c21125d59.jpg",
-      "quantity": 1
+      "quantity": 0
+    },
+    {
+      "name": "Set Gena - Talle Unico - Negro",
+      "model": "Set Gena",
+      "category": "Vestidos",
+      "price": 28000,
+      "size": null,
+      "photo": "images/import-99bb7051238d93d8b5bdf245e64e5a45d900f4aa.jpg",
+      "quantity": 2
     },
     {
       "name": "BM7360 - Negro - Talle 100",
@@ -20,7 +29,7 @@
       "quantity": 1
     },
     {
-      "name": "BM7360 - Azul - Talle 90",
+      "name": "BM7360 - Talle 90 - Azul",
       "model": "BM7360",
       "category": "Trajes de Baño",
       "price": 18000,
@@ -71,7 +80,7 @@
       "price": 26000,
       "size": null,
       "photo": "images/import-6bbb3524798c0302c88bd0df6878b48d2a9b0f83.jpg",
-      "quantity": 1
+      "quantity": 0
     },
     {
       "name": "BM8110 - Marron - Talle 95",
@@ -125,7 +134,7 @@
       "price": 15000,
       "size": null,
       "photo": "images/import-46a5d067077ccd180fbe958f1b339535af048d67.jpg",
-      "quantity": 2
+      "quantity": 1
     },
     {
       "name": "BM8110 - Talle 90 - Verde",
@@ -161,6 +170,15 @@
       "price": 15000,
       "size": null,
       "photo": "images/import-e7486a4f3c865124cf054be1defa8f846eb92132.jpg",
+      "quantity": 2
+    },
+    {
+      "name": "Vestido Carilo - Talle unico - Negro",
+      "model": "Vestido Carilo",
+      "category": "Vestidos",
+      "price": 22000,
+      "size": null,
+      "photo": "images/import-41ce62e9a9fd38175bb5e11f9cca84b3951593cc.jpg",
       "quantity": 2
     },
     {
@@ -251,7 +269,7 @@
       "price": 12000,
       "size": null,
       "photo": "images/import-aeb8634c5c9cd150589f9036fee503c8a7bbfca3.jpg",
-      "quantity": 2
+      "quantity": 1
     },
     {
       "name": "Wide Leg Azul Raw - Talle 38",
@@ -269,7 +287,7 @@
       "price": 18000,
       "size": null,
       "photo": null,
-      "quantity": 4
+      "quantity": 2
     },
     {
       "name": "Camisa Musculosa- Talle M- Rosa",
@@ -278,7 +296,7 @@
       "price": 20000,
       "size": null,
       "photo": "images/import-fecbe9468ce362a56f94e23d1d557fbaff416847.jpg",
-      "quantity": 2
+      "quantity": 0
     },
     {
       "name": "Wide Leg Azul Raw - Talle 40",
@@ -368,7 +386,7 @@
       "price": 28500,
       "size": null,
       "photo": "images/import-cd8db819decb3892b74e70a2a53e06d07dd6b669.jpg",
-      "quantity": 2
+      "quantity": 1
     },
     {
       "name": "Camisa Corset Sami - Talle unico (3) - Beige",
@@ -395,7 +413,7 @@
       "price": 25000,
       "size": null,
       "photo": "images/import-6d5ba66bb7e544a69faefe51c634413ac75dda0f.jpg",
-      "quantity": 1
+      "quantity": 0
     },
     {
       "name": "Chaleco Cruzado- Talle Único- Rojo",
@@ -494,7 +512,7 @@
       "price": 15000,
       "size": null,
       "photo": "images/import-95cc837531c9a3185a43d4d20b9e58eb767aacc3.jpg",
-      "quantity": 4
+      "quantity": 3
     },
     {
       "name": "Wide Leg Azul Raw - Talle 44",
@@ -587,6 +605,15 @@
       "quantity": 1
     },
     {
+      "name": "Vestido Carilo - Talle unico - Gris Melange",
+      "model": "Vestido Carilo",
+      "category": "Vestidos",
+      "price": 22000,
+      "size": null,
+      "photo": "images/import-41ce62e9a9fd38175bb5e11f9cca84b3951593cc.jpg",
+      "quantity": 2
+    },
+    {
       "name": "BM9170 - Rojo - Talle 85",
       "model": "BM9170",
       "category": "Trajes de Baño",
@@ -599,7 +626,7 @@
       "name": "Body Yami - Talle unico - Chocolate",
       "model": "Body Yami",
       "category": "Blusas",
-      "price": 15500,
+      "price": 15000,
       "size": null,
       "photo": "images/import-57f487499dcae041da2395892bf0471ab91add66.jpg",
       "quantity": 1
@@ -626,7 +653,7 @@
       "name": "Mini Oxido C/Tapa - Talle 34",
       "model": "Mini Oxido C/Tapa",
       "category": "Faldas",
-      "price": 25000,
+      "price": 25500,
       "size": null,
       "photo": "images/import-e4ba9addbe7494b2f757efc618a94c4e85681df5.jpg",
       "quantity": 1
@@ -656,6 +683,15 @@
       "price": 15000,
       "size": null,
       "photo": "images/import-82ee6591369d1d6f302b6775904b062f98622a5b.jpg",
+      "quantity": 1
+    },
+    {
+      "name": "Vestido Carilo - Talle unico - Vison",
+      "model": "Vestido Carilo",
+      "category": "Vestidos",
+      "price": 22000,
+      "size": null,
+      "photo": "images/import-41ce62e9a9fd38175bb5e11f9cca84b3951593cc.jpg",
       "quantity": 1
     },
     {
@@ -704,6 +740,15 @@
       "quantity": 1
     },
     {
+      "name": "Set Coral - Talle Unico -  Negro",
+      "model": "Set Coral",
+      "category": "Vestidos",
+      "price": 25000,
+      "size": null,
+      "photo": "images/import-fece0c3ba267ef98a901c4f137734bb829c85c3e.jpg",
+      "quantity": 4
+    },
+    {
       "name": "Set Kim - Talle Único - Rosa",
       "model": "Set Kim",
       "category": "Vestidos",
@@ -722,6 +767,15 @@
       "quantity": 1
     },
     {
+      "name": "Set Coral - Talle Unico -  Rojo",
+      "model": "Set Coral",
+      "category": "Vestidos",
+      "price": 25000,
+      "size": null,
+      "photo": "images/import-fece0c3ba267ef98a901c4f137734bb829c85c3e.jpg",
+      "quantity": 1
+    },
+    {
       "name": "Camisa Cloe - Talle unico - Blanco",
       "model": "Camisa Cloe",
       "category": "Camisetas",
@@ -737,7 +791,7 @@
       "price": 20000,
       "size": null,
       "photo": "images/import-fecbe9468ce362a56f94e23d1d557fbaff416847.jpg",
-      "quantity": 3
+      "quantity": 2
     },
     {
       "name": "Top Mao - Talle Único - Blanco",
@@ -770,7 +824,7 @@
       "name": "Mini Oxido C/Tapa - Talle 36",
       "model": "Mini Oxido C/Tapa",
       "category": "Faldas",
-      "price": 25000,
+      "price": 25500,
       "size": null,
       "photo": "images/import-e4ba9addbe7494b2f757efc618a94c4e85681df5.jpg",
       "quantity": 1
@@ -824,10 +878,10 @@
       "name": "Body Yami - Talle unico - Blanco",
       "model": "Body Yami",
       "category": "Blusas",
-      "price": 15500,
+      "price": 15000,
       "size": null,
       "photo": "images/import-57f487499dcae041da2395892bf0471ab91add66.jpg",
-      "quantity": 2
+      "quantity": 1
     },
     {
       "name": "Short Pollera Volados - Talle 2 - Negro",
@@ -890,7 +944,7 @@
       "price": 15000,
       "size": null,
       "photo": "images/import-82ee6591369d1d6f302b6775904b062f98622a5b.jpg",
-      "quantity": 1
+      "quantity": 0
     },
     {
       "name": "Helecho - Talle Único - Chocolate",
@@ -899,7 +953,25 @@
       "price": 24000,
       "size": null,
       "photo": "images/import-9cc71f5f72d8c8a209d056da3d558c797a3c3df1.jpg",
+      "quantity": 0
+    },
+    {
+      "name": "Set Coral - Talle Unico -  Rosa",
+      "model": "Set Coral",
+      "category": "Vestidos",
+      "price": 25000,
+      "size": null,
+      "photo": "images/import-fece0c3ba267ef98a901c4f137734bb829c85c3e.jpg",
       "quantity": 2
+    },
+    {
+      "name": "Set Coral - Talle Unico -  Off Withe",
+      "model": "Set Coral",
+      "category": "Vestidos",
+      "price": 25000,
+      "size": null,
+      "photo": "images/import-fece0c3ba267ef98a901c4f137734bb829c85c3e.jpg",
+      "quantity": 4
     },
     {
       "name": "Body Splash Victoria Secret - Aqua Kiss",
@@ -950,7 +1022,7 @@
       "name": "Body Yami - Talle unico - Beige",
       "model": "Body Yami",
       "category": "Blusas",
-      "price": 15500,
+      "price": 15000,
       "size": null,
       "photo": "images/import-57f487499dcae041da2395892bf0471ab91add66.jpg",
       "quantity": 1
@@ -992,13 +1064,13 @@
       "quantity": 0
     },
     {
-      "name": "BM7360 - Negro - Talle 90",
+      "name": "BM7360 - Talle 90 - Negro",
       "model": "BM7360",
       "category": "Trajes de Baño",
       "price": 18000,
       "size": null,
       "photo": "images/import-cdec719b2d78e65a161dbb7db523a7d23fedb276.jpg",
-      "quantity": 1
+      "quantity": 0
     },
     {
       "name": "Camisa Corset Ginera - Talle unico (3) - Blanco",
@@ -1061,7 +1133,7 @@
       "price": 12000,
       "size": null,
       "photo": "images/import-8c79e34357a1a2e96b0f10a6fe35432f04597f11.jpg",
-      "quantity": 3
+      "quantity": 0
     },
     {
       "name": "Helecho - Talle Único - Negro",
@@ -1088,7 +1160,7 @@
       "price": 18000,
       "size": null,
       "photo": "images/import-073ad2d0968153c246a6fa0ae646c857c620b53b.jpg",
-      "quantity": 2
+      "quantity": 0
     },
     {
       "name": "Wide Leg Azul Raw - Talle 46",
@@ -1106,7 +1178,7 @@
       "price": 28000,
       "size": null,
       "photo": "images/import-0bfed936115a8120cb7d3555aafeaa93302e2a5f.jpg",
-      "quantity": 1
+      "quantity": 0
     },
     {
       "name": "Chaleco Glow - Talle Único- Beige",
@@ -1202,7 +1274,7 @@
       "name": "Mini Oxido C/Tapa - Talle 40",
       "model": "Mini Oxido C/Tapa",
       "category": "Faldas",
-      "price": 25000,
+      "price": 25500,
       "size": null,
       "photo": "images/import-e4ba9addbe7494b2f757efc618a94c4e85681df5.jpg",
       "quantity": 0
@@ -1259,7 +1331,7 @@
       "price": 13000,
       "size": null,
       "photo": null,
-      "quantity": 2
+      "quantity": 1
     },
     {
       "name": "Short Angela - Talle 34",
@@ -1268,7 +1340,7 @@
       "price": 25000,
       "size": null,
       "photo": "images/import-6d5ba66bb7e544a69faefe51c634413ac75dda0f.jpg",
-      "quantity": 1
+      "quantity": 0
     },
     {
       "name": "Globo- Talle Único- Negro",
@@ -1376,7 +1448,7 @@
       "price": 24500,
       "size": null,
       "photo": "images/import-a484dd3d74f548d6c1e1fe8afa47f7847ec2572f.jpg",
-      "quantity": 1
+      "quantity": 0
     },
     {
       "name": "Body Splash Victoria Secret - Love Spell",
@@ -1394,7 +1466,7 @@
       "price": 20000,
       "size": null,
       "photo": "images/import-fecbe9468ce362a56f94e23d1d557fbaff416847.jpg",
-      "quantity": 2
+      "quantity": 0
     },
     {
       "name": "Capa Irregular - Talle Único - Blanco",
@@ -1418,7 +1490,7 @@
       "name": "Mini Oxido C/Tapa - Talle 38",
       "model": "Mini Oxido C/Tapa",
       "category": "Faldas",
-      "price": 25000,
+      "price": 25500,
       "size": null,
       "photo": "images/import-e4ba9addbe7494b2f757efc618a94c4e85681df5.jpg",
       "quantity": 2
@@ -1433,13 +1505,22 @@
       "quantity": 2
     },
     {
+      "name": "Set Gena - Talle Unico - Chocolate",
+      "model": "Set Gena",
+      "category": "Vestidos",
+      "price": 28000,
+      "size": null,
+      "photo": "images/import-99bb7051238d93d8b5bdf245e64e5a45d900f4aa.jpg",
+      "quantity": 2
+    },
+    {
       "name": "BM9310 - Marron - Talle 90",
       "model": "BM9310",
       "category": "Trajes de Baño",
       "price": 18000,
       "size": null,
       "photo": "images/import-f655b2de58cabfc257974207acc36864ef4ab0d4.jpg",
-      "quantity": 1
+      "quantity": 0
     },
     {
       "name": "Pollera Sirena - Talle Único- Negro",
@@ -1448,6 +1529,15 @@
       "price": 15000,
       "size": null,
       "photo": "images/import-70888c33d29146bf40f9713fa91f7f3e0c10366a.jpg",
+      "quantity": 2
+    },
+    {
+      "name": "Set Coral - Talle Unico -  Chocolate",
+      "model": "Set Coral",
+      "category": "Vestidos",
+      "price": 25000,
+      "size": null,
+      "photo": "images/import-fece0c3ba267ef98a901c4f137734bb829c85c3e.jpg",
       "quantity": 2
     },
     {
@@ -1494,6 +1584,258 @@
       "size": null,
       "photo": "images/import-f8628b8793a36bff00ae6aae239b3c93bd574e3e.jpg",
       "quantity": 1
+    },
+    {
+      "name": "10 Pupera",
+      "model": "10 Pupera",
+      "category": "Camisetas",
+      "price": 14000,
+      "size": null,
+      "photo": "images/import-6ce8fe24b1d3022bc12d6fbe1d9952f5b4a9f871.jpg",
+      "quantity": 4
+    },
+    {
+      "name": "4 Blusita Frunce",
+      "model": "4 Blusita Frunce",
+      "category": "Blusas",
+      "price": 12000,
+      "size": null,
+      "photo": "images/import-d12b7edd8fc4da3248cf94376ddb7f321a296608.jpg",
+      "quantity": 0
+    },
+    {
+      "name": "9 Bermudas",
+      "model": "9 Bermudas",
+      "category": "Shorts",
+      "price": 32000,
+      "size": null,
+      "photo": "images/import-5436e89ad5cd1c01656f6f4e20b477af1feed827.jpg",
+      "quantity": 3
+    },
+    {
+      "name": "25 Vestido",
+      "model": "25 Vestido",
+      "category": "Vestidos",
+      "price": 25000,
+      "size": null,
+      "photo": "images/import-3e8055166b8a7304ccc03711b7f1f59abbfae916.jpg",
+      "quantity": 1
+    },
+    {
+      "name": "19 Conjunto",
+      "model": "19 Conjunto",
+      "category": "Vestidos",
+      "price": 35000,
+      "size": null,
+      "photo": "images/import-f7bc3d02ba5000af247f4d238d921a7f7fa33145.jpg",
+      "quantity": 6
+    },
+    {
+      "name": "18 Shorts Sastreros",
+      "model": "18 Shorts Sastreros",
+      "category": "Shorts",
+      "price": 22000,
+      "size": null,
+      "photo": "images/import-c510c63f0cc6d54216b7b04e473fe14d8db90d54.jpg",
+      "quantity": 13
+    },
+    {
+      "name": "11 Corset",
+      "model": "11 Corset",
+      "category": "Blusas",
+      "price": 22000,
+      "size": null,
+      "photo": "images/import-4fb742ac2abb485d55fbb0a72ab4cb4835b89d74.jpg",
+      "quantity": 0
+    },
+    {
+      "name": "24 Vestido",
+      "model": "24 Vestido",
+      "category": "Vestidos",
+      "price": 22000,
+      "size": null,
+      "photo": "images/import-af52690d813287a71721d6c434bb6c489208fbeb.jpg",
+      "quantity": 1
+    },
+    {
+      "name": "21 Polleras",
+      "model": "21 Polleras",
+      "category": "Faldas",
+      "price": 18000,
+      "size": null,
+      "photo": "images/import-abb62490efce3f9f64af787ed2f591eb9492d6f1.jpg",
+      "quantity": 4
+    },
+    {
+      "name": "23 Jeans Strass",
+      "model": "23 Jeans Strass",
+      "category": "Pantalones",
+      "price": 55000,
+      "size": null,
+      "photo": "images/import-9d7de18f25c0fad9c6f5cd23de29bdc45f2aad05.jpg",
+      "quantity": 3
+    },
+    {
+      "name": "7 Shorts",
+      "model": "7 Shorts",
+      "category": "Shorts",
+      "price": 25000,
+      "size": null,
+      "photo": "images/import-df6d175fae96385cffc670cbf8bc339ec8ad638d.jpg",
+      "quantity": 2
+    },
+    {
+      "name": "22 Conjuntos",
+      "model": "22 Conjuntos",
+      "category": "Monos",
+      "price": 23000,
+      "size": null,
+      "photo": "images/import-39de3a0ee01b9fb3c997505f72e6501beeabd3cc.jpg",
+      "quantity": 7
+    },
+    {
+      "name": "20 Mono",
+      "model": "20 Mono",
+      "category": "Vestidos",
+      "price": 28000,
+      "size": null,
+      "photo": "images/import-1d4b7e1bccd36fc1d0f4374ff0e74e8e26a735d3.jpg",
+      "quantity": 3
+    },
+    {
+      "name": "14 Camisas Cortas",
+      "model": "14 Camisas Cortas",
+      "category": "Camisetas",
+      "price": 15000,
+      "size": null,
+      "photo": "images/import-bd29f37c714f0f5a944e6f0292922e52d2f187fa.jpg",
+      "quantity": 3
+    },
+    {
+      "name": "16 Conjunto",
+      "model": "16 Conjunto",
+      "category": "Monos",
+      "price": 35000,
+      "size": null,
+      "photo": "images/import-061de25f4086a56d78704845d8e8c4003d6ceee8.jpg",
+      "quantity": 6
+    },
+    {
+      "name": "26",
+      "model": "26",
+      "category": "Vestidos",
+      "price": 45000,
+      "size": null,
+      "photo": "images/import-58a66591297deb7592587acb6203f56b209678e5.jpg",
+      "quantity": 0
+    },
+    {
+      "name": "Cintos",
+      "model": "Cintos",
+      "category": "Cinturones",
+      "price": 12000,
+      "size": null,
+      "photo": null,
+      "quantity": 6
+    },
+    {
+      "name": "17 Pant. Sastreros",
+      "model": "17 Pant. Sastreros",
+      "category": "Pantalones",
+      "price": 32000,
+      "size": null,
+      "photo": "images/import-37e4289f6ffbb4dd7ddc951a522487d0bb88c176.jpg",
+      "quantity": 7
+    },
+    {
+      "name": "12 Corset",
+      "model": "12 Corset",
+      "category": "Blusas",
+      "price": 22000,
+      "size": null,
+      "photo": "images/import-2b312614159dad0bc46c3f5f21688553591e84d5.jpg",
+      "quantity": 4
+    },
+    {
+      "name": "2 FRUNCE",
+      "model": "2 FRUNCE",
+      "category": "Vestidos",
+      "price": 38000,
+      "size": null,
+      "photo": "images/import-3da8ebe0369a1a67e04f1ee9778aa11f84878111.jpg",
+      "quantity": 1
+    },
+    {
+      "name": "3 Estampado",
+      "model": "3 Estampado",
+      "category": "Vestidos",
+      "price": 32000,
+      "size": null,
+      "photo": "images/import-36c7d7bdaff1d7b81c44b9e4b4e10518825eea80.jpg",
+      "quantity": 4
+    },
+    {
+      "name": "5 Remes Algodón",
+      "model": "5 Remes Algodón",
+      "category": "Camisetas",
+      "price": 12000,
+      "size": null,
+      "photo": "images/import-0c477e3155c6916029b02878240cbebabf8261b8.jpg",
+      "quantity": 16
+    },
+    {
+      "name": "15 Corset",
+      "model": "15 Corset",
+      "category": "Blusas",
+      "price": 22000,
+      "size": null,
+      "photo": "images/import-a2013bbc355c7ad76f6840e5d8ddbd26b92d91a1.jpg",
+      "quantity": 3
+    },
+    {
+      "name": "13 Camisas Largas",
+      "model": "13 Camisas Largas",
+      "category": "Camisetas",
+      "price": 20000,
+      "size": null,
+      "photo": "images/import-b91f7351857d517a0bf8202ea42020372e6f4339.jpg",
+      "quantity": 6
+    },
+    {
+      "name": "8 Jeans Rotieh",
+      "model": "8 Jeans Rotieh",
+      "category": "Pantalones",
+      "price": 35000,
+      "size": null,
+      "photo": "images/import-2c948faebf00f99705c7e6dc7bc05dfb6219f939.jpg",
+      "quantity": 3
+    },
+    {
+      "name": "1 VESTIDO HINDÚ",
+      "model": "1 VESTIDO HINDÚ",
+      "category": "Vestidos",
+      "price": 32000,
+      "size": null,
+      "photo": "images/import-750543749e3465348efa40a1e3165f1e11419494.jpg",
+      "quantity": 1
+    },
+    {
+      "name": "6 Básicas Microfibra",
+      "model": "6 Básicas Microfibra",
+      "category": "Blusas",
+      "price": 15000,
+      "size": null,
+      "photo": "images/import-f601653589345f3485d3989e39c77521ebc64330.jpg",
+      "quantity": 8
+    },
+    {
+      "name": "27 Top",
+      "model": "27 Top",
+      "category": "Blusas",
+      "price": 15000,
+      "size": null,
+      "photo": "images/import-d3b21db56720ff285cf522370e6b772f33fe0e2d.jpg",
+      "quantity": 5
     }
   ]
 }
