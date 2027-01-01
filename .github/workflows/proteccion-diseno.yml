@@ -7,7 +7,7 @@ on:
 permissions:
   contents: read
 jobs:
-  design-v103:
+  design-v104:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -22,7 +22,7 @@ jobs:
               exit 1
             fi
           }
-          check prueba-catalogo.html d698a1b7c0988958de97b977b2408f9d2e005bb1
+          check prueba-catalogo.html 1e3d6391b1a46113c05c0b453d1c79242353acf2
           check index.html a3c470d0eb79b2734bf14a188537dba65c600fed
           check logo-limpio.svg e9108b33ed5b9ed677011f7df25eedde0d544925
           check marca-todachic.svg 78283e8f5ecdaa6410aa1547f5000b95584a0fe2
